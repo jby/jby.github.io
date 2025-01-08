@@ -25,7 +25,7 @@ Saturday August 15 2015, 5 days after my 46th birthday, I suffered a stroke whil
 
 I didn't realize what happened myself, I didn't even realize something happened at all other than I felt drunk and a bit dizzy.
 
-My wife however realized more or less immediately what happened and called an ambulance, which arrived within 15 minutes.
+My wife (working in healthcare) however realized more or less immediately what happened and called an ambulance, which arrived within 15 minutes.
 
 After the initial <a href="https://en.wikipedia.org/wiki/CT_scan" target="_blank">CT-scan</a> at the local hospital i Norrköping it was confirmed that I'd suffered an <a href="http://www.stroke.org/understand-stroke/what-stroke/ischemic-stroke" target="_blank">Ischemic stroke</a> and my treatment was initiated with a blood thinning medicine, <a href="https://en.wikipedia.org/wiki/Thrombolysis" target="_blank">thrombolysis</a>. I was put back in the (same) ambulance and driven on to the <a href="https://en.wikipedia.org/wiki/Link%C3%B6ping_University_Hospital" target="_blank">University Hospital in Linköping</a> where I was examined by a neurologist who confirmed a <a href="https://en.wikipedia.org/wiki/Cerebral_infarction" target="_blank">Cerebral Infarction</a> from the CT-images and by physical examination.
 
